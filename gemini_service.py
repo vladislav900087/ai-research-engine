@@ -1,5 +1,6 @@
 from schemas import ResearchPlan
 from client import client
+from sdk_function_calling import send_request_to_gemini
 
 def generate_research_plan(question: str) -> ResearchPlan:
     response = client.models.generate_content(
@@ -13,4 +14,9 @@ def generate_research_plan(question: str) -> ResearchPlan:
     )
 
     return ResearchPlan.model_validate_json(response.text)
+
+def research_with_tools(question: str) -> str:
+    response = send_request_to_gemini(question)
+
+    return response
 
