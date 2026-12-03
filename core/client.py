@@ -1,5 +1,5 @@
 from google import genai
-from settings import settings
+from core.settings import settings
 
 
 

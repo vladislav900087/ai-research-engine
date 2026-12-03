@@ -1,5 +1,5 @@
-from client import client
-from schemas import ResearchPlan
+from core.client import client
+from schemas.research_schemas import ResearchPlan
 
 
 response = client.models.generate_content(model='gemini-3.5-flash-lite',
