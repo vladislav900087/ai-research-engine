@@ -1,6 +1,6 @@
 from google.genai import types
-from tools import search_documents
-from client import client
+from tools.document_search import search_documents
+from core.client import client
 
 
 def send_request_to_gemini(question: str) -> str:

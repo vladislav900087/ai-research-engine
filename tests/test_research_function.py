@@ -1,4 +1,4 @@
-from gemini_service import generate_research_plan
+from research.service import generate_research_plan
 
 
 response = generate_research_plan(

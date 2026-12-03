@@ -1,6 +1,6 @@
-from schemas import ResearchPlan
-from client import client
-from sdk_function_calling import send_request_to_gemini
+from schemas.research_schemas import ResearchPlan
+from core.client import client
+from research.function_calling import send_request_to_gemini
 
 def generate_research_plan(question: str) -> ResearchPlan:
     response = client.models.generate_content(
